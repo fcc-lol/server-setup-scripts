@@ -396,7 +396,7 @@ if echo "{
     \"react-dom\": \"^18.3.1\",
     \"styled-components\": \"^6.1.11\",
     \"express\": \"^4.19.2\",
-    \"better-sqlite3\": \"^11.0.0\"
+    \"better-sqlite3\": \"^13.2.0\"
   },
   \"devDependencies\": {
     \"@vitejs/plugin-react\": \"^4.3.4\",
